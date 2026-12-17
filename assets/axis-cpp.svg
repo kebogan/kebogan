@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="30" viewBox="0 0 76 30" role="img" aria-label="C++">
+  <title>C++</title>
+  <path fill="#14171b" d="M0 0H71l5 5v25H0z"/>
+  <path d="M25.8 10 18 5.5 9.8 10.3v9.4l8.2 4.8 7.8-4.5" fill="none" stroke="#aeb9c3" stroke-width="1.4"/>
+  <path d="M20 12a3.9 3.9 0 1 0 0 6" fill="none" stroke="#f1f4f6" stroke-width="2.3"/>
+  <path d="M20 15h3.5m-1.75-1.75v3.5M24.6 15h3.5m-1.75-1.75v3.5" fill="none" stroke="#ff5b1a" stroke-width="1.15"/>
+  <text x="34" y="20" fill="#f0f2f5" font-family="Segoe UI,Arial,Microsoft YaHei,PingFang SC,Noto Sans CJK SC,sans-serif" font-size="14" font-weight="600">C++</text>
+</svg>
